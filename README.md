@@ -1,15 +1,15 @@
-# C & DSA Mastery (SNIST)
+# C & DSA Mastery 
 
 A static learning site: 50 C problems in 5 levels, hints, solutions, test cases, quizzes and progress tracking.
 
 ## Step 1: Publish on GitHub Pages (no coding tools needed)
 1. Sign in at github.com. Click **+** then **New repository**.
-2. Name it `snist-c-dsa-learning-platform`, choose **Public**, click **Create repository**.
+2. Name it `c-dsa-learning-platform`, choose **Public**, click **Create repository**.
 3. On the empty repository page click **uploading an existing file**.
 4. Unzip the download (GitHub does not unpack zip files). Select **everything that came out** and drag it into the page.
 5. Click **Commit changes**. Check that `index.html` is at the top level of the repository.
 6. Open **Settings > Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**.
-7. Wait a few minutes. The site is at `https://YOUR-USERNAME.github.io/snist-c-dsa-learning-platform/`
+7. Wait a few minutes. The site is at `https://YOUR-USERNAME.github.io/c-dsa-learning-platform/`
 
 ## Step 2: Test it
 Open a problem, reveal hints, write code, mark it Completed, then check the Dashboard.
